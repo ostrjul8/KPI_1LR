@@ -1,0 +1,81 @@
+body { 
+  font-family: Arial, sans-serif; 
+  margin: 20px; 
+  background: #f4f4f4; 
+}
+
+h1 {
+  text-align: center;
+}
+
+section { 
+  background: white; 
+  padding: 15px; 
+  margin: 15px 0; 
+  border-radius: 8px; 
+}
+
+h2 { 
+  color: #333; 
+}
+
+.example { 
+  margin: 10px 0; 
+  padding: 10px; 
+  border: 1px solid #ccc; 
+  background: #fafafa; 
+}
+
+.tabs button { 
+  padding: 8px 15px; 
+  cursor: pointer; 
+  border: 1px solid #888;
+  background: #eee;
+  margin-right: 5px;
+  border-radius: 5px;
+}
+
+.tab-content { 
+  display: none; 
+  margin-top: 10px; 
+  padding: 10px;
+  background: #f9f9f9;
+  border: 1px solid #ccc;
+}
+
+.tab-content.active { 
+  display: block; 
+}
+
+table, th, td { 
+  border: 1px solid #666; 
+  border-collapse: collapse; 
+  padding: 5px; 
+}
+
+.tooltip { 
+  position: relative; 
+  cursor: help; 
+  border-bottom: 1px dashed #000; 
+}
+
+.tooltip span { 
+  visibility: hidden; 
+  background: #333; 
+  color: #fff; 
+  text-align: center; 
+  padding: 5px; 
+  border-radius: 5px;
+  position: absolute; 
+  z-index: 1; 
+  bottom: 125%; 
+  left: 50%; 
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.tooltip:hover span { 
+  visibility: visible; 
+  opacity: 1; 
+}

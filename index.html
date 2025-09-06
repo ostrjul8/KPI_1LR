@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>UI for students</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<h1>UI for students</h1>
+
+<section>
+    <h2>1. Radiobutton</h2>
+    <p>A radiobutton is a graphical user interface element that allows the user to select <b>only one</b> of the items in a set.</p>
+    <p>Radio buttons are grouped together in groups of two or more and are usually displayed on the screen as round holes that can be empty (not selected) or a dot (selected).</p> 
+    <p>Titles are usually displayed next to each radio button, describing what each option means. When the user selects an option, the other options are automatically deselected.</p>
+    <div class="example">
+        <p>Choose your favorite color:</p>
+        <label><input type="radio" name="color" value="red">Red</label><br>
+        <label><input type="radio" name="color" value="blue">Yellow</label><br>
+        <label><input type="radio" name="color" value="green">Another</label>
+    </div>
+</section>
+
+<section>
+    <h2>2. Checkbox</h2>
+    <p>In programming, a checkbox is a graphical user interface element that allows the user to make a multiple selection from several options.</p>
+    <p>Typically, checkboxes are displayed on the screen as a small square that can have two states: "off" (empty) and "on" (a checkmark or cross is checked). </p>
+    <p>A title describing the content of the flag is usually displayed next to the flag.</p>
+    <div class="example">
+        <p>Choose your favorite colors:</p>
+        <label><input type="checkbox">Red</label>
+        <label><input type="checkbox">Yellow</label>
+        <label><input type="checkbox">Blue</label>
+        <label><input type="checkbox">Green</label>
+        <label><input type="checkbox">White</label>
+        <label><input type="checkbox">Black</label>
+    </div>
+</section>
+
+<section>
+    <h2>3. Text input</h2>
+    <p>A text input is a graphical user interface element (widget) designed for entering a small amount of text without line breaks. </p>
+    <p>It looks like a small rectangle filled with a background color (usually white), and when it receives input focus, a cursor appears in it, inviting you to enter text into the field.</p>
+    <div class="example">
+        <p>Name:</p>
+        <input type="text" placeholder="Youe name">
+    </div>
+    <div class="example">
+        <p>Password:</p>
+        <input type="password" placeholder="••••••••">
+    </div>
+</section>
+
+<section>
+    <h2>4. Tabs</h2>
+    <p>A tab is a graphical user interface element that allows you to switch between multiple documents or panels within a single window.</p>
+    <p> At any given time, the contents of only one tab are displayed in the space allocated for display.</p>
+    <p> Moving between tabs is done by clicking the mouse on the corresponding protrusions, which are located mainly horizontally at the top of the window. </p>
+    <p>There are options for vertical placement of tabs.</p>
+    <div class="example">
+        <div class="tabs">
+            <button onclick="openTab(event,'tab1')">Tab 1</button>
+            <button onclick="openTab(event,'tab2')">Tab 2</button>
+            <button onclick="openTab(event,'tab3')">Tab 3</button>
+        </div>
+        <div id="tab1" class="tab-content active"><p>What Tab 1 shows</p></div>
+        <div id="tab2" class="tab-content"><p>What Tab 2 shows</p></div>
+        <div id="tab3" class="tab-content"><p>What Tab 3 shows</p></div>
+    </div>
+</section>
+
+<section>
+    <h2>5. Button</h2>
+    <p>An important role in the form is played by an object called the Button control.</p>
+    <p>In general, a button is any screen element with a defined border that, when pressed, performs some action. A button has two states: "pressed" and "released."</p>
+    <p>The change in the state of the button can be displayed on the screen. Depending on the visual style, the button can have a convex, concave, or flat appearance.</p>
+    <p>Also, when "pressing", its indentation into the surface is most often visually simulated.</p>
+    <div class="example">
+        <button>Button</button>
+        <button disabled>Inactive button</button>
+    </div>
+    <div class="example">
+        <button onclick="alert('The button was pressed!')">Click here!</button>
+    </div>
+</section>
+
+<section>
+    <h2>6. Text label</h2>
+    <p>A text label is a user interface element that displays text on a window form. In some cases, text up to 255 characters long is allowed.</p>
+    <p>Typically, labels are used to explain any text fields, sliders, and other widgets.</p>
+    <p>It is usually a static element without any interactivity. In some cases, labels can respond to events, such as mouse clicks, or allow text to be copied to the clipboard, but all such methods are not standard practices in user interface design.</p>
+    <div class="example">
+        <label for="age">Вік:</label>
+        <input type="number" id="age">
+    </div>
+    <div class="example">
+        <label for="email">Email:</label>
+        <input type="email" id="email">
+    </div>
+</section>
+
+<section>
+    <h2>7. Link</h2>
+    <p>A link is an active (highlighted) text, image, or button on a web page, clicking on which (activating a hyperlink) causes a transition to another page or to another part of the page on which it is located.</p>
+    <p>In another definition, a hyperlink is the address of another network information resource in URL format that is thematically, logically, or in any other way related to the document in which this link is defined.</p>
+    <div class="example">
+        <a href="https://google.com" target="_blank">Google</a>
+    </div>
+    <div class="example">
+        <a href="mailto:test@example.com">Send an email</a>
+    </div>
+</section>
+
+<section>
+    <h2>8. Tooltip</h2>
+    <p>A tooltip is a widget, a graphical user interface (GUI) element, that appears when the mouse cursor hovers over a menu item or other GUI element without pressing a button.</p>
+    <p>The tooltip appears as a word bubble or "cloud" that contains a comment or extended explanation of the item.</p>
+    <P>Tooltips do not appear on mobile operating systems that do not have a cursor.</P>
+    <div class="example">
+        <p>Hover the cursor: 
+        <span class="tooltip">Text
+        <span>This is a tooltip</span>
+        </span>
+        </p>
+    </div>
+    <div class="example">
+        <p>Tooltip button:
+        <button class="tooltip">Info
+        <span>More information</span>
+        </button>
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>9. Dropdown list</h2>
+    <p>A dropdown list is a graphical user interface control, a list that allows the user to select a single value from a list.</p>
+    <p>When a drop-down list is activated, it displays (drops down) a list of values ​​from which the user can select one.</p>
+    <p>When the user selects a new value, the control returns to a passive state and displays the selected value. There is also multiple choice.</p>
+    <div class="example">
+        <p>Choose the best color:</p>
+        <select>
+            <option>Red</option>
+            <option>Green</option>
+            <option>Yellow</option>
+            <option>Black</option>
+            <option>White</option>
+        </select>
+    </div>
+    <div class="example">
+        <p>Choose the best programming languages (hold down button, multiple selection):</p>
+        <select multiple>
+            <option>JavaScript</option>
+            <option>Python</option>
+            <option>C++</option>
+            <option>C#</option>
+            <option>Java</option>
+        </select>
+    </div>
+</section>
+
+<section>
+    <h2>10. Data grid</h2>
+    <p>A data grid is a formatted table that allows you to display large data sets in a structured way, while supporting features such as sorting, filtering, editing, searching, and virtual scrolling for convenient viewing of thousands of records.</p>
+    <div class="example">
+    <table>
+        <tr>
+            <th>№</th>
+            <th>Student</th>
+            <th>Subject</th>
+            <th>Rating</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Bob</td>
+            <td>Math</td>
+            <td>95</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Max</td>
+            <td>Physics</td>
+            <td>88</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Kate</td>
+            <td>Programming</td>
+            <td>100</td>
+        </tr>
+    </table>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
